@@ -1318,5 +1318,7 @@
   "Для большинства задач подойдут FirstVDS или SpaceWeb. Если нужна гибкость и почасовая оплата, CLO. Облако (VPC/ВМ): Selectel или Yandex Cloud. Windows Server есть у FirstVDS, SpaceWeb, Selectel, Yandex Cloud и UltraVDS (удобно под 1С/RDP). Я помогу выбрать под вашу задачу.": "For most tasks, FirstVDS or SpaceWeb. Flexibility and hourly billing, CLO. Cloud (VPC/VMs), Selectel or Yandex Cloud. Windows Server is available on FirstVDS, SpaceWeb, Selectel, Yandex Cloud, and UltraVDS (handy for 1C/RDP). I’ll help pick for your task.",
   "Для большинства MAX-ботов отлично подходят SpaceWeb от 277 ₽ или FirstVDS от 249 ₽. Если нужна гибкость, CLO. Я помогу подобрать под вашу нагрузку.": "For most MAX bots SpaceWeb from 277 ₽ or FirstVDS from 249 ₽ work great. Need flexibility, CLO. I’ll size for your load.",
   "Отзывы обо мне доступны на Яндекс Картах.": "Reviews about my work are on Yandex Maps.",
-  "ИТ Решения, Настройка VPS": "IT Solutions, VPS setup"
+  "ИТ Решения, Настройка VPS": "IT Solutions, VPS setup",
+  "Выберите провайдера и купите сервер, потом я настрою его под ключ. Для ботов и WP сайтов лучший вариант: FirstVDS (от 249 ₽) или SpaceWeb (от 277 ₽ с защитой от DDoS).": "Choose a provider and buy a server, then I set it up turnkey. For bots and WP sites the best options are FirstVDS (from 249 ₽) or SpaceWeb (from 277 ₽ with DDoS protection).",
+  "Да. Купите любой VPS (например FirstVDS), пришлите мне доступ, я всё настрою. Это самый популярный вариант.": "Yes. Buy any VPS (for example FirstVDS), send me access, and I will set it up. This is the most popular option."
 }
